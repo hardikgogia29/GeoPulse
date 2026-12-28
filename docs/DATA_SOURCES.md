@@ -107,27 +107,25 @@ result would be a legitimate finding rather than a bug.
   agree with the roster to under 10 cm; 2,204 of 2,459 observed stations appear in the
   roster, and only 2 roster stations never appear in 2023-2024 trips.
 
-## Deferred - not required for v1, add later if pursued
+## Deferred
 
 ### Station capacity / dock counts
-- Phase 8 estimates capacity statistically from trip-flow patterns (q95 of daily
-  cumulative net-flow range) because no ground-truth capacity data is on hand.
 - Citi Bike's live GBFS feed (`station_information.json`) has *current* capacity
   only - not historical. A historical GBFS archive would be needed for accurate
   2023-2024 capacity.
 - Until then the statistical estimate is the real v1 approach, not a placeholder.
 
 ### Road quality / pavement condition
-- NYC DOT pavement rating + resurfacing records. Low priority.
+- NYC DOT pavement rating + resurfacing records.
 
 ### Subway/transit proximity
-- MTA subway entrance locations. Plausible demand driver, optional.
+- MTA subway entrance locations.
 
 ### Venue-specific event schedules
 - Would fill the "ticketed arena events" gap. No single clean public dataset.
 
 ### School calendar
-- NYC DOE academic calendar. Minor effect. Skip unless ablation shows a gap.
+- NYC DOE academic calendar. Minor effect.
 
 ## Not a data pull - handle in code
 - **Public holidays:** Python `holidays` library.

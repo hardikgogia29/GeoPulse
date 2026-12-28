@@ -145,7 +145,7 @@ tests/        146 tests: 82 passing on a fresh clone, 74 data-skipped,
 
 FastAPI backend + map frontend. Click anywhere on NYC, get a demand forecast for that cell, nearby available docks, and a chat assistant that explains the prediction.
 
-Works without any API key (deterministic keyword router as fallback). Optionally uses Claude if `ANTHROPIC_API_KEY` is set. The assistant has explicit honesty rules baked in — it can't attribute demand to events or weather, because the ablation showed those features are noise.
+Works without any API key (deterministic keyword router as fallback). Optionally uses Claude if `ANTHROPIC_API_KEY` is set.
 
 ```bash
 uvicorn app.server:app --reload --port 8000
